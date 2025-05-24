@@ -1,0 +1,26 @@
+{
+  "name": "age-gate-check-js",
+  "version": "0.1.0",
+  "description": "Work out someone's age from a date of birth, check a minimum age, and handle 29 February births explicitly.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "age-check": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "age-verification",
+    "age-check",
+    "kyc",
+    "id-verification",
+    "compliance",
+    "date-of-birth",
+    "validation"
+  ],
+  "license": "MIT"
+}
